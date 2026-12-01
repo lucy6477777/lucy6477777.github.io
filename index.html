@@ -6,113 +6,19 @@
   <meta name="robots" content="noindex">
   <meta name="description" content="Siqi (Lucy) Liu. Research on game agents, real-time hand tracking, and tools for checking model behavior.">
   <title>Siqi (Lucy) Liu</title>
-  <style>
-    :root {
-      color-scheme: light;
-      font: 100%/1.65 system-ui, -apple-system, sans-serif;
-      color: #292929;
-      background: #fff;
-      --link: #204f82;
-      --muted: #555;
-      --rule: #e4e4e4;
-    }
-    * { box-sizing: border-box; }
-    body { margin: 0; }
-    h1, h2, h3, p { margin: 0; }
-    a { color: var(--link); text-underline-offset: .15em; }
-    button { color: inherit; font: inherit; }
-    :focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
-    .wrap { width: min(63rem, calc(100% - 4rem)); margin: auto; }
-    header { border-bottom: 1px solid var(--rule); }
-    nav.wrap { display: flex; align-items: center; gap: 1.6rem; min-height: 3.6rem; }
-    nav a { color: #484848; font-size: .94rem; text-decoration: none; }
-    nav a:first-child { font-weight: 670; margin-right: .75rem; }
-    nav a:hover { text-decoration: underline; }
-    main.wrap {
-      display: grid;
-      grid-template-columns: 11.75rem minmax(0, 1fr);
-      gap: 3.75rem;
-      align-items: start;
-      padding: 3rem 0 4.25rem;
-    }
-    .profile { position: sticky; top: 1.25rem; }
-    h1 { font-size: 1.7rem; line-height: 1.2; margin: .15rem 0 .45rem; }
-    .profile p { color: var(--muted); }
-    .profile p + p { margin-top: .5rem; }
-    .profile a { display: inline-block; margin-top: .7rem; }
-    section { scroll-margin-top: 1rem; }
-    section + section { margin-top: 2.05rem; }
-    h2 { font-size: 1.32rem; font-weight: 660; line-height: 1.3; margin-bottom: .65rem; }
-    #about p { max-width: 64ch; }
-    #about p + p { margin-top: .7rem; }
-    .projects { list-style: none; padding: 0; margin: 0; }
-    .projects li + li { margin-top: .9rem; }
-    .projects h3 { font-size: 1rem; font-weight: 650; }
-    .projects p { color: var(--muted); }
-    .timeline { margin-top: 1.75rem; padding-top: .85rem; border-top: 1px solid var(--rule); }
-    .track { position: relative; height: 96px; margin: .05rem 0 .02rem; touch-action: pan-y; }
-    .track canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
-    .stop {
-      position: absolute;
-      width: 37px; height: 35px;
-      transform: translate(-50%, -17px);
-      border: 0; background: transparent; padding: 0; cursor: pointer;
-      -webkit-tap-highlight-color: transparent;
-    }
-    .stop::before {
-      content: "";
-      position: absolute; left: 50%; top: 17px;
-      transform: translate(-50%, -50%);
-      width: 9px; height: 9px; border-radius: 50%;
-      background: #fff; border: 1px solid #70858a;
-    }
-    .stop[aria-pressed="true"]::before {
-      width: 11px; height: 11px; background: #f6fffe; border-color: #3c8b80;
-      box-shadow: 0 0 5px #31bda8, 0 0 12px #73d8cbb0;
-    }
-    .stop span {
-      position: absolute; top: 33px; left: 50%; transform: translateX(-50%);
-      width: clamp(54px, 15vw, 104px);
-      padding: 2px 0; text-align: center;
-      color: #555; font-size: .84rem; line-height: 1.24;
-    }
-    .stop[aria-pressed="true"] span { color: #245d58; text-decoration: underline; text-underline-offset: 3px; }
-    @media (prefers-reduced-motion: reduce) {
-      .stop[aria-pressed="true"]::before { box-shadow: 0 0 6px #73d8cb99; }
-    }
-    .timeline-entries { list-style: none; padding: 0; margin: 0; }
-    .timeline-entries li {
-      display: grid; grid-template-columns: 8.2rem minmax(0, 1fr); gap: .6rem;
-      padding: .35rem 0 .35rem .7rem; border-left: 2px solid transparent;
-    }
-    .timeline-entries .when { color: var(--muted); font-size: .9rem; font-variant-numeric: tabular-nums; }
-    .timeline-entries .is-active { border-color: #86c6bc; }
-    .timeline-entries strong { font-weight: 650; }
-    @media (max-width: 700px) {
-      .wrap { width: calc(100% - 2rem); }
-      nav.wrap { gap: 1rem; min-height: 3.2rem; }
-      nav a:first-child { margin-right: .3rem; }
-      main.wrap { grid-template-columns: 1fr; gap: 1.35rem; padding: 1.7rem 0 3rem; }
-      .profile { position: static; border-bottom: 1px solid var(--rule); padding-bottom: 1rem; }
-      .profile a { margin-top: .33rem; }
-      section + section { margin-top: 1.55rem; }
-      .timeline-entries li { grid-template-columns: 1fr; gap: 0; padding-block: .45rem; }
-    }
-    @media (max-width: 400px) {
-      .stop span { font-size: .75rem; }
-    }
-  </style>
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/timeline.js" defer></script>
 </head>
 <body id="top">
-  <header>
+  <header class="site-header">
     <nav class="wrap" aria-label="Main navigation">
       <a href="#top">Home</a>
       <a href="#about">About</a>
-      <a href="#projects">Projects</a>
       <a href="#experience">Timeline</a>
+      <a href="#projects">Projects</a>
     </nav>
   </header>
-  <main class="wrap">
+  <main class="wrap homepage">
     <aside class="profile" aria-labelledby="name">
       <h1 id="name">Siqi (Lucy) Liu</h1>
       <p>AI Engineer</p>
@@ -126,223 +32,130 @@
         <p>I’m now a research assistant in Biwei Huang’s lab at UC San Diego, working on agents that build and test games. I’m interested in what happens when an agent makes a mistake halfway through a long task. How can it catch the error, and how can it tell whether its fix worked?</p>
       </section>
 
-      <section id="projects" aria-labelledby="projects-title">
+      <section class="timeline" id="experience" aria-labelledby="timeline-title">
+        <div class="section-heading">
+          <h2 id="timeline-title">Project Timeline</h2>
+          <div class="timeline-controls" hidden>
+            <button type="button" data-step="-1" aria-controls="timeline-rail">Earlier</button>
+            <button type="button" data-step="1" aria-controls="timeline-rail">Later</button>
+          </div>
+        </div>
+        <p class="timeline-hint" id="timeline-hint">Drag or scroll sideways to explore.</p>
+        <div class="timeline-rail" id="timeline-rail" tabindex="0" role="region" aria-labelledby="timeline-title" aria-describedby="timeline-hint">
+          <ol class="timeline-track" role="list">
+            <li class="timeline-entry" id="stage-cuhk">
+              <button class="timeline-dot" type="button" aria-label="Scroll to CUHK" hidden></button>
+              <p class="timeline-date">Aug 2021 – Dec 2022</p>
+              <h3>The Chinese University of Hong Kong</h3>
+              <p>Studied cell and molecular biology before transferring to Michigan.</p>
+            </li>
+            <li class="timeline-entry" id="stage-berkeley">
+              <button class="timeline-dot" type="button" aria-label="Scroll to Berkeley" hidden></button>
+              <p class="timeline-date">Jan – Dec 2023</p>
+              <h3>Sleep circuit research</h3>
+              <p class="timeline-place">UC Berkeley · Yang Dan Lab</p>
+              <p>Studied mouse sleep circuits during a year at Berkeley and co-authored a paper in <i>Cell</i>.</p>
+              <a href="projects/sleep-circuits.html">Sleep circuits project</a>
+            </li>
+            <li class="timeline-entry" id="stage-michigan">
+              <button class="timeline-dot" type="button" aria-label="Scroll to Michigan" hidden></button>
+              <p class="timeline-date">Jan 2024 – May 2026</p>
+              <h3>Data Science at Michigan</h3>
+              <p class="timeline-place">University of Michigan</p>
+              <p>Earned a B.S. in Data Science with High Honors. My honors thesis studied which video frames a hand-tracking model should learn from.</p>
+              <a href="projects/freebie.html#honors-thesis">Honors thesis</a>
+            </li>
+            <li class="timeline-entry" id="stage-glioblastoma">
+              <button class="timeline-dot" type="button" aria-label="Scroll to glioblastoma imaging" hidden></button>
+              <p class="timeline-date">May 2024 – Feb 2026</p>
+              <h3>Glioblastoma imaging</h3>
+              <p class="timeline-place">University of Michigan · Multidisciplinary Design Program</p>
+              <p>Led a student team studying whether pathology slides can predict gene-expression patterns associated with survival.</p>
+              <a href="projects/glioblastoma.html">Glioblastoma project</a>
+            </li>
+            <li class="timeline-entry" id="stage-freebie">
+              <button class="timeline-dot" type="button" aria-label="Scroll to Freebie" hidden></button>
+              <p class="timeline-date">Sep 2024 – May 2026</p>
+              <h3>Real-time hand tracking</h3>
+              <p class="timeline-place">University of Michigan · Draelos Lab</p>
+              <p>Trained and deployed models that track primate finger joints from video during BCI experiments.</p>
+              <a href="projects/freebie.html">Freebie project</a>
+            </li>
+            <li class="timeline-entry" id="stage-timekettle">
+              <button class="timeline-dot" type="button" aria-label="Scroll to Timekettle" hidden></button>
+              <p class="timeline-date">May – Sep 2026</p>
+              <h3>Real-time speech translation</h3>
+              <p class="timeline-place">Timekettle · Software Engineer Intern</p>
+              <p>Built end-to-end tests and latency monitoring for the live translation pipeline.</p>
+              <a href="projects/timekettle.html">Timekettle project</a>
+            </li>
+            <li class="timeline-entry" id="stage-ucsd">
+              <button class="timeline-dot" type="button" aria-label="Scroll to game agents" hidden></button>
+              <p class="timeline-date">2026 – Present</p>
+              <h3>Agents that build and test games</h3>
+              <p class="timeline-place">UC San Diego · Biwei Huang Lab</p>
+              <p>Designed a benchmark and evaluator for GameAnything, and worked on the agent architecture and fine-tuning for RSIGame.</p>
+              <a href="projects/gameanything.html">GameAnything</a>
+              <a href="projects/rsigame.html">RSIGame</a>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="projects" id="projects" aria-labelledby="projects-title">
         <h2 id="projects-title">Projects</h2>
-        <ul class="projects">
+        <ul class="project-grid" role="list">
           <li>
-            <h3><a href="https://arxiv.org/abs/2611.29238">GameAnything</a> · Co-first author</h3>
-            <p>I proposed the benchmark and designed its scoring rubrics and evaluator. It uses gameplay replays and independent playtesting to check what works and how closely the result follows the reference. We compared its scores with human ratings. The benchmark covers 205 tasks across 14 games.</p>
+            <a class="project-card" href="projects/gameanything.html" aria-labelledby="gameanything-title">
+              <p class="project-meta">UC San Diego · Co-first author</p>
+              <h3 id="gameanything-title">GameAnything</h3>
+              <p>How do you score a playable game extension made from a video, image, or piece of writing? I designed the benchmark and its evaluation.</p>
+              <span class="project-link">Project details</span>
+            </a>
           </li>
           <li>
-            <h3><a href="https://arxiv.org/abs/2609.39045">RSIGame</a></h3>
-            <p>I designed two loops for an agent that improves a game over multiple rounds. One finds bugs and replays the same inputs after a fix. The other compares checkpoints and keeps the best version. I also fine-tuned the generator on verified development traces.</p>
+            <a class="project-card" href="projects/rsigame.html" aria-labelledby="rsigame-title">
+              <p class="project-meta">UC San Diego · Agent development</p>
+              <h3 id="rsigame-title">RSIGame</h3>
+              <p>I designed a way for agents to find bugs in their own games, replay a fix, and keep track of which version works best.</p>
+              <span class="project-link">Project details</span>
+            </a>
           </li>
           <li>
-            <h3>Freebie and my honors thesis</h3>
-            <p>I trained and deployed models that track primate finger joints from video in real time. For my thesis, I built a way to flag unfamiliar poses during a session so researchers could decide which frames to label for retraining.</p>
+            <a class="project-card" href="projects/freebie.html" aria-labelledby="freebie-title">
+              <p class="project-meta">University of Michigan · BCI research</p>
+              <h3 id="freebie-title">Freebie and my honors thesis</h3>
+              <p>I trained models to track finger joints in real time and built a way to flag unfamiliar poses during an experiment.</p>
+              <span class="project-link">Project details</span>
+            </a>
+          </li>
+          <li>
+            <a class="project-card" href="projects/timekettle.html" aria-labelledby="timekettle-title">
+              <p class="project-meta">Timekettle · Software engineering</p>
+              <h3 id="timekettle-title">Real-time speech translation</h3>
+              <p>I tested the path from spoken audio to translated output and built monitoring to show where time was spent.</p>
+              <span class="project-link">Project details</span>
+            </a>
+          </li>
+          <li>
+            <a class="project-card" href="projects/glioblastoma.html" aria-labelledby="glioblastoma-title">
+              <p class="project-meta">University of Michigan · Student team lead</p>
+              <h3 id="glioblastoma-title">Glioblastoma imaging</h3>
+              <p>I led a team linking survival-associated gene expression to what we could learn from whole-slide pathology images.</p>
+              <span class="project-link">Project details</span>
+            </a>
+          </li>
+          <li>
+            <a class="project-card" href="projects/sleep-circuits.html" aria-labelledby="sleep-title">
+              <p class="project-meta">UC Berkeley · Neuroscience research</p>
+              <h3 id="sleep-title">Sleep circuits in mice</h3>
+              <p>My first neuroscience lab experience was an experimental study of how the frontal cortex responds during non-REM sleep.</p>
+              <span class="project-link">Project details</span>
+            </a>
           </li>
         </ul>
       </section>
-
-      <section class="timeline" id="experience" aria-labelledby="timeline-title">
-        <h2 id="timeline-title">Project timeline</h2>
-        <div id="track" class="track" role="group" aria-label="Timeline stops. Use left and right arrow keys to move between stops." hidden>
-          <canvas aria-hidden="true"></canvas>
-          <button class="stop" type="button" aria-controls="stage-cuhk" aria-pressed="true"><span>CUHK</span></button>
-          <button class="stop" type="button" aria-controls="stage-berkeley" aria-pressed="false"><span>Berkeley</span></button>
-          <button class="stop" type="button" aria-controls="stage-michigan" aria-pressed="false"><span>Michigan</span></button>
-          <button class="stop" type="button" aria-controls="stage-timekettle" aria-pressed="false"><span>Timekettle</span></button>
-          <button class="stop" type="button" aria-controls="stage-ucsd" aria-pressed="false"><span>UC San Diego</span></button>
-        </div>
-        <ol class="timeline-entries">
-          <li id="stage-cuhk"><span class="when">2021–2022</span><p><strong>The Chinese University of Hong Kong.</strong> Studied cell and molecular biology.</p></li>
-          <li id="stage-berkeley"><span class="when">2023</span><p><strong>UC Berkeley, Yang Dan Lab.</strong> Worked on mouse sleep experiments and co-authored a <a href="https://doi.org/10.1016/j.cell.2023.11.012"><i>Cell</i> paper on sleep circuits</a>.</p></li>
-          <li id="stage-michigan"><span class="when">2024–2026</span><p><strong>University of Michigan.</strong> Worked on real-time hand tracking in the Draelos Lab and led a student team studying gene expression and pathology images in glioblastoma.</p></li>
-          <li id="stage-timekettle"><span class="when">May–Sep 2026</span><p><strong>Timekettle, Software Engineer Intern.</strong> Built end-to-end tests and latency monitoring for a real-time speech translation system.</p></li>
-          <li id="stage-ucsd"><span class="when">2026–present</span><p><strong>UC San Diego, Biwei Huang Lab.</strong> I work on agents that build and test games.</p></li>
-        </ol>
-      </section>
     </div>
   </main>
-  <script>
-    "use strict";
-
-    const track = document.querySelector("#track");
-    const canvas = track.querySelector("canvas");
-    const ctx = canvas.getContext("2d");
-
-    if (ctx) {
-      const stops = [...track.querySelectorAll(".stop")];
-      const entries = stops.map(stop => document.getElementById(stop.getAttribute("aria-controls")));
-      const reduced = matchMedia("(prefers-reduced-motion: reduce)");
-      const positions = stops.map((_, index) => (index + .5) / stops.length);
-      const baseline = 38;
-      let width = 0, height = 0, selected = 0, frame = 0;
-      let visible = true, wave = null, swipe = null;
-
-      function choose(index, replay = false) {
-        const previous = selected;
-        if (index === previous && !replay) return;
-        selected = index;
-        stops.forEach((stop, i) => {
-          stop.setAttribute("aria-pressed", String(i === index));
-          entries[i].classList.toggle("is-active", i === index);
-        });
-        wave = reduced.matches ? null : { from: previous, start: performance.now() };
-        schedule();
-      }
-
-      function chooseNearest(along) {
-        const fraction = along / width;
-        const nearest = positions.reduce((best, position, index) =>
-          Math.abs(position - fraction) < Math.abs(positions[best] - fraction) ? index : best, 0);
-        choose(nearest);
-      }
-
-      function stroke(start, end, color, size = 1) {
-        ctx.beginPath();
-        ctx.moveTo(start, baseline);
-        ctx.lineTo(end, baseline);
-        ctx.strokeStyle = color;
-        ctx.lineWidth = size;
-        ctx.lineCap = "round";
-        ctx.stroke();
-      }
-
-      function halo(x, radius, opacity) {
-        const glow = ctx.createRadialGradient(x, baseline, 0, x, baseline, radius);
-        glow.addColorStop(0, "rgba(92, 225, 206," + opacity + ")");
-        glow.addColorStop(.4, "rgba(97, 216, 202," + opacity * .53 + ")");
-        glow.addColorStop(1, "rgba(123, 221, 212,0)");
-        ctx.fillStyle = glow;
-        ctx.fillRect(x - radius, baseline - radius, radius * 2, radius * 2);
-      }
-
-      function lightTrail(x, reach, intensity, first, last) {
-        const left = Math.max(first, x - reach);
-        const right = Math.min(last, x + reach);
-        if (right <= left) return;
-        const gradient = ctx.createLinearGradient(x - reach, 0, x + reach, 0);
-        gradient.addColorStop(0, "rgba(75, 203, 185,0)");
-        gradient.addColorStop(.42, "rgba(62, 205, 187," + intensity * .64 + ")");
-        gradient.addColorStop(.54, "rgba(146, 246, 228," + intensity + ")");
-        gradient.addColorStop(1, "rgba(75, 203, 185,0)");
-        stroke(left, right, gradient, 2.3);
-      }
-
-      function paint(now) {
-        ctx.clearRect(0, 0, width, height);
-        const first = width * .065;
-        const last = width * .935;
-        const active = positions[selected] * width;
-        halo(active, 27, .25);
-        stroke(first, last, "#a7bbbd");
-        lightTrail(active, 45, .69, first, last);
-
-        if (!reduced.matches) {
-          const period = 4700;
-          const progress = (now % period) / period;
-          const run = first - 48 + (last - first + 96) * progress;
-          lightTrail(run, Math.min(70, width * .13), .58, first, last);
-
-          if (wave) {
-            const age = (now - wave.start) / 830;
-            if (age >= 1) {
-              wave = null;
-            } else if (age >= 0) {
-              const fade = (1 - age) ** 1.5;
-              const expansion = 1 - (1 - age) ** 2;
-              halo(active, 22 + expansion * 21, .55 * fade);
-              ctx.beginPath();
-              ctx.arc(active, baseline, 7 + expansion * 24, 0, Math.PI * 2);
-              ctx.strokeStyle = "rgba(62, 172, 155," + fade * .49 + ")";
-              ctx.lineWidth = 1;
-              ctx.stroke();
-              const distance = expansion * width * .34;
-              lightTrail(active - distance, 46, fade, first, last);
-              lightTrail(active + distance, 46, fade, first, last);
-              if (wave.from !== selected && age < .67) {
-                const origin = positions[wave.from] * width;
-                const fraction = Math.min(1, age / .67);
-                lightTrail(origin + (active - origin) * fraction, 38, .86 * (1 - fraction), first, last);
-              }
-            }
-          }
-        }
-      }
-
-      function animate(now) {
-        frame = 0;
-        if (!visible || document.hidden) return;
-        paint(now);
-        if (!reduced.matches) schedule();
-      }
-      function schedule() {
-        if (!frame && visible && !document.hidden) frame = requestAnimationFrame(animate);
-      }
-      function fit() {
-        width = track.clientWidth;
-        height = track.clientHeight;
-        const scale = Math.min(devicePixelRatio || 1, 2);
-        canvas.width = Math.round(width * scale);
-        canvas.height = Math.round(height * scale);
-        ctx.setTransform(scale, 0, 0, scale, 0, 0);
-        stops.forEach((stop, i) => {
-          stop.style.left = (positions[i] * 100) + "%";
-          stop.style.top = baseline + "px";
-        });
-        paint(performance.now());
-        schedule();
-      }
-
-      new ResizeObserver(fit).observe(track);
-      new IntersectionObserver(entries => {
-        visible = entries[0].isIntersecting;
-        schedule();
-      }).observe(track);
-      reduced.addEventListener("change", () => { wave = null; schedule(); });
-      document.addEventListener("visibilitychange", schedule);
-      track.addEventListener("pointerdown", event => {
-        if (event.pointerType === "touch") {
-          swipe = { id: event.pointerId, x: event.clientX, y: event.clientY, active: false };
-        }
-      });
-      track.addEventListener("pointermove", event => {
-        if (event.pointerType !== "touch" || swipe?.id !== event.pointerId) return;
-        if (!swipe.active) {
-          const dx = Math.abs(event.clientX - swipe.x);
-          const dy = Math.abs(event.clientY - swipe.y);
-          if (dx < 8 || dx <= dy) return;
-          swipe.active = true;
-          track.setPointerCapture(event.pointerId);
-        }
-        chooseNearest(event.clientX - track.getBoundingClientRect().left);
-      });
-      function endSwipe(event) {
-        if (swipe?.id === event.pointerId) swipe = null;
-      }
-      track.addEventListener("pointerup", endSwipe);
-      track.addEventListener("pointercancel", endSwipe);
-      track.addEventListener("lostpointercapture", event => {
-        if (event.target === track) endSwipe(event);
-      });
-      stops.forEach((stop, index) => {
-        stop.addEventListener("pointerenter", event => {
-          if (event.pointerType === "mouse") choose(index);
-        });
-        stop.addEventListener("click", () => choose(index, true));
-        stop.addEventListener("focus", () => choose(index));
-        stop.addEventListener("keydown", event => {
-          const delta = {ArrowLeft: -1, ArrowUp: -1, ArrowRight: 1, ArrowDown: 1}[event.key];
-          if (delta === undefined) return;
-          event.preventDefault();
-          stops[Math.min(stops.length - 1, Math.max(0, index + delta))].focus();
-        });
-      });
-      entries[selected].classList.add("is-active");
-      track.hidden = false;
-      fit();
-    }
-  </script>
 </body>
 </html>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="I worked on the test and monitoring systems behind live speech translation. My job was to make failures easier to reproduce and delays easier to locate.">
+  <title>Real-time speech translation · Siqi (Lucy) Liu</title>
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="wrap" aria-label="Main navigation">
+      <a href="../">Siqi (Lucy) Liu</a>
+      <a href="../#experience">Timeline</a>
+      <a href="../#projects">Projects</a>
+    </nav>
+  </header>
+  <main class="wrap case-study">
+    <article>
+      <header>
+        <p class="project-meta">Timekettle · Software Engineer Intern · May–September 2026</p>
+        <h1>Real-time speech translation</h1>
+        <p class="summary">I worked on the test and monitoring systems behind live speech translation. My job was to make failures easier to reproduce and delays easier to locate.</p>
+      </header>
+      <section aria-labelledby="problem">
+        <h2 id="problem">What needed testing</h2>
+        <p>During a live conversation, audio passes through several stages before translated output reaches the listener. A test needs to exercise that complete path. When it fails, the team needs to know which part of the pipeline was responsible.</p>
+      </section>
+      <section aria-labelledby="contribution">
+        <h2 id="contribution">What I built</h2>
+        <ul>
+          <li>Defined end-to-end test scenarios that could be run again across different conversation modes.</li>
+          <li>Added latency monitoring that broke down response time by pipeline stage.</li>
+          <li>Set up integration checks so changes could be tested against the backend before they were merged.</li>
+        </ul>
+      </section>
+      <footer><a href="../#projects">Back to all projects</a></footer>
+    </article>
+  </main>
+</body>
+</html>

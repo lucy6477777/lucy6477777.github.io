@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="I trained and deployed pose models that estimate primate finger-joint positions from camera frames during brain–computer interface experiments. My honors thesis asked how a deployed model could flag unfamiliar frames for review.">
+  <title>Freebie and my honors thesis · Siqi (Lucy) Liu</title>
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="wrap" aria-label="Main navigation">
+      <a href="../">Siqi (Lucy) Liu</a>
+      <a href="../#experience">Timeline</a>
+      <a href="../#projects">Projects</a>
+    </nav>
+  </header>
+  <main class="wrap case-study">
+    <article>
+      <header>
+        <p class="project-meta">University of Michigan · Draelos Lab · 2024–2026</p>
+        <h1>Freebie and my honors thesis</h1>
+        <p class="summary">I trained and deployed pose models that estimate primate finger-joint positions from camera frames during brain–computer interface experiments. My honors thesis asked how a deployed model could flag unfamiliar frames for review.</p>
+        <p class="case-links">
+          <a href="https://www.biorxiv.org/content/10.64898/2026.11.11.765959v1">Freebie preprint</a>
+        </p>
+      </header>
+      <section aria-labelledby="system">
+        <h2 id="system">Real-time markerless tracking</h2>
+        <p>Freebie uses camera video to estimate finger movement during an experiment. The system delivers those estimates quickly enough for them to control a virtual hand. My part was the keypoint modeling pipeline, from annotating training frames to training and deploying the DeepLabCut models.</p>
+        <dl class="evidence">
+          <div><dt>Median end-to-end latency at 30 FPS</dt><dd>15.8 ms</dd></div>
+          <div><dt>Frames over the 33.3 ms budget at 30 FPS</dt><dd>1 of 83,166</dd></div>
+        </dl>
+      </section>
+      <section id="honors-thesis" aria-labelledby="thesis-title">
+        <h2 id="thesis-title">Honors thesis</h2>
+        <p><i>Adaptive Frame Selection and Online Learning for Real-Time Markerless Hand Tracking</i> · April 2026</p>
+        <p>Nearby video frames often contain nearly the same pose. I grouped frames across recordings to choose a more varied training set. I also built an online clustering method to flag new or rare frames as they arrived, so a researcher could decide what to annotate before retraining.</p>
+        <p>In one controlled check, replaying a familiar video produced zero flags. A separate session with unfamiliar poses produced eight flags and one new cluster.</p>
+      </section>
+      <footer><a href="../#projects">Back to all projects</a></footer>
+    </article>
+  </main>
+</body>
+</html>

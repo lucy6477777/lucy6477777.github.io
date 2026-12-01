@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="GameAnything asks coding agents to turn a video, image, or piece of writing into a playable extension for an existing game. I proposed the benchmark and designed how to evaluate the result.">
+  <title>GameAnything · Siqi (Lucy) Liu</title>
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="wrap" aria-label="Main navigation">
+      <a href="../">Siqi (Lucy) Liu</a>
+      <a href="../#experience">Timeline</a>
+      <a href="../#projects">Projects</a>
+    </nav>
+  </header>
+  <main class="wrap case-study">
+    <article>
+      <header>
+        <p class="project-meta">UC San Diego · Biwei Huang Lab · Co-first author · 2026</p>
+        <h1>GameAnything</h1>
+        <p class="summary">GameAnything asks coding agents to turn a video, image, or piece of writing into a playable extension for an existing game. I proposed the benchmark and designed how to evaluate the result.</p>
+        <p class="case-links">
+          <a href="https://arxiv.org/abs/2611.29238">Paper</a>
+          <a href="https://huggingface.co/spaces/GameAnything/GameAnything">Project demos</a>
+          <a href="https://github.com/AetherLabsAI/GameAnything-Bench">Benchmark and code</a>
+        </p>
+      </header>
+      <section aria-labelledby="benchmark">
+        <h2 id="benchmark">What the benchmark tests</h2>
+        <p>Some tasks ask an agent to build an extension from a reference. Others start with an existing version and ask for an edit. An edit has to make the requested change while preserving the gameplay it was supposed to keep.</p>
+        <dl class="evidence">
+          <div><dt>Benchmark tasks</dt><dd>205</dd></div>
+          <div><dt>Games covered</dt><dd>14</dd></div>
+          <div><dt>Construction / editing</dt><dd>125 / 80</dd></div>
+        </dl>
+      </section>
+      <section aria-labelledby="contribution">
+        <h2 id="contribution">What I designed</h2>
+        <p>I designed scoring rubrics with three anchors for each item and required construction criteria to point back to evidence in the reference. I designed an evaluator that first checks whether the extension loads, then replays the submitted gameplay on a clean instance. The full version also uses an independent playtester and resolves disagreements between the two checks.</p>
+      </section>
+      <section aria-labelledby="validation">
+        <h2 id="validation">How we checked the evaluator</h2>
+        <p>We compared the automated scores with two human raters on 40 submissions. The full evaluator reached a Pearson correlation of 0.87 with human scores and put the six tested agent models in the same order as the human raters.</p>
+      </section>
+      <footer><a href="../#projects">Back to all projects</a></footer>
+    </article>
+  </main>
+</body>
+</html>

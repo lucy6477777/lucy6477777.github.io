@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="RSIGame is a system for improving a generated game over many rounds. I worked on the two loops that guide those rounds and fine-tuned the generator on verified development traces.">
+  <title>RSIGame · Siqi (Lucy) Liu</title>
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="wrap" aria-label="Main navigation">
+      <a href="../">Siqi (Lucy) Liu</a>
+      <a href="../#experience">Timeline</a>
+      <a href="../#projects">Projects</a>
+    </nav>
+  </header>
+  <main class="wrap case-study">
+    <article>
+      <header>
+        <p class="project-meta">UC San Diego · Biwei Huang Lab · Co-author · 2026</p>
+        <h1>RSIGame</h1>
+        <p class="summary">RSIGame is a system for improving a generated game over many rounds. I worked on the two loops that guide those rounds and fine-tuned the generator on verified development traces.</p>
+        <p class="case-links">
+          <a href="https://arxiv.org/abs/2609.39045">Paper</a>
+          <a href="https://huggingface.co/spaces/RSIGame/rsigame-page">Project demos</a>
+        </p>
+      </header>
+      <section aria-labelledby="problem">
+        <h2 id="problem">The problem</h2>
+        <p>A generated game can build and run while still having broken interactions. Repeated edits can fix one behavior and break another. We wanted the agent to collect evidence about what actually changed as it iterated.</p>
+      </section>
+      <section aria-labelledby="contribution">
+        <h2 id="contribution">What I designed</h2>
+        <ul>
+          <li><strong>Local loop.</strong> Explore the game, pick an issue to fix, edit the code, and replay the same inputs to check whether the issue is resolved.</li>
+          <li><strong>Global loop.</strong> Compare checkpointed versions, retain the best one found so far, and monitor whether further rounds are helping.</li>
+          <li><strong>Fine-tuning.</strong> Train the generator on filtered generation, planning, and repair traces to reuse successful development patterns.</li>
+        </ul>
+      </section>
+      <section aria-labelledby="evaluation">
+        <h2 id="evaluation">How we evaluated it</h2>
+        <p>We tested on 140 GameCraft-Bench tasks across Godot and Phaser. In the paper’s Godot setting with GPT-5.5, the benchmark score rose from 50.26 for initial generation to 64.53 after RSIGame’s refinement.</p>
+      </section>
+      <footer><a href="../#projects">Back to all projects</a></footer>
+    </article>
+  </main>
+</body>
+</html>
