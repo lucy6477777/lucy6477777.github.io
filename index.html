@@ -12,150 +12,144 @@
 <body id="top">
   <header class="site-header">
     <nav class="wrap" aria-label="Main navigation">
-      <a href="#top">Home</a>
+      <a href="#top">Siqi Liu</a>
       <a href="#about">About</a>
       <a href="#experience">Timeline</a>
       <a href="#projects">Projects</a>
+      <a href="https://github.com/lucy6477777">GitHub</a>
     </nav>
   </header>
-  <main class="wrap homepage">
-    <aside class="profile" aria-labelledby="name">
-      <h1 id="name">Siqi (Lucy) Liu</h1>
-      <p>AI Engineer</p>
-      <p>B.S. in Data Science<br>University of Michigan</p>
-      <a href="https://github.com/lucy6477777">GitHub</a>
-    </aside>
-    <div>
-      <section id="about" aria-labelledby="about-title">
-        <h2 id="about-title">About me</h2>
-        <p>I started in biology and spent a year at Berkeley studying sleep circuits in mice. I then transferred to the University of Michigan, where I graduated with High Honors in Data Science and built software to track finger movements during brain–computer interface experiments.</p>
-        <p>I’m now a research assistant in Biwei Huang’s lab at UC San Diego, working on agents that build and test games. I’m interested in what happens when an agent makes a mistake halfway through a long task. How can it catch the error, and how can it tell whether its fix worked?</p>
-      </section>
+  <main>
+    <section class="intro wrap" id="about" aria-labelledby="name">
+      <div class="intro-identity">
+        <h1 id="name">Siqi (Lucy) Liu</h1>
+        <p class="intro-role">AI Engineer</p>
+        <p class="intro-education">B.S. in Data Science, High Honors<br>University of Michigan</p>
+        <a class="primary-link" href="#projects">View projects</a>
+      </div>
+      <div class="intro-bio">
+        <p>I started in biology at the Chinese University of Hong Kong and spent a year at Berkeley studying sleep circuits in mice. At Michigan, I moved into data science and built software to track finger movements during brain–computer interface experiments.</p>
+        <p>Now at UC San Diego, I work on agents that build and test games. I’m interested in how an agent can catch a mistake halfway through a long task and tell whether its fix actually worked.</p>
+      </div>
+    </section>
 
-      <section class="timeline" id="experience" aria-labelledby="timeline-title">
-        <div class="section-heading">
-          <h2 id="timeline-title">Project Timeline</h2>
-          <div class="timeline-controls" hidden>
-            <button type="button" data-step="-1" aria-controls="timeline-rail">Earlier</button>
-            <button type="button" data-step="1" aria-controls="timeline-rail">Later</button>
-          </div>
-        </div>
-        <p class="timeline-hint" id="timeline-hint">Drag or scroll sideways to explore.</p>
+    <section class="timeline-section" id="experience" aria-labelledby="timeline-title">
+      <div class="wrap">
+        <h2 id="timeline-title">Project Timeline</h2>
         <div class="timeline-rail" id="timeline-rail" tabindex="0" role="region" aria-labelledby="timeline-title" aria-describedby="timeline-hint">
-          <ol class="timeline-track" role="list">
-            <li class="timeline-entry" id="stage-cuhk">
-              <button class="timeline-dot" type="button" aria-label="Scroll to CUHK" hidden></button>
-              <p class="timeline-date">Aug 2021 – Dec 2022</p>
-              <h3>The Chinese University of Hong Kong</h3>
-              <p>Studied cell and molecular biology before transferring to Michigan.</p>
+          <ol class="timeline-line" role="list">
+            <li>
+              <a class="milestone" href="#about">
+                <span class="milestone-node" aria-hidden="true"></span>
+                <span class="milestone-label"><span class="milestone-date">2021–2022</span><strong>Cell &amp; molecular biology</strong><span>CUHK</span></span>
+              </a>
             </li>
-            <li class="timeline-entry" id="stage-berkeley">
-              <button class="timeline-dot" type="button" aria-label="Scroll to Berkeley" hidden></button>
-              <p class="timeline-date">Jan – Dec 2023</p>
-              <h3>Sleep circuit research</h3>
-              <p class="timeline-place">UC Berkeley · Yang Dan Lab</p>
-              <p>Studied mouse sleep circuits during a year at Berkeley and co-authored a paper in <i>Cell</i>.</p>
-              <a href="projects/sleep-circuits.html">Sleep circuits project</a>
+            <li>
+              <a class="milestone" href="#sleep-circuits">
+                <span class="milestone-node" aria-hidden="true"></span>
+                <span class="milestone-label"><span class="milestone-date">2023</span><strong>Sleep circuit research</strong><span>UC Berkeley</span></span>
+              </a>
             </li>
-            <li class="timeline-entry" id="stage-michigan">
-              <button class="timeline-dot" type="button" aria-label="Scroll to Michigan" hidden></button>
-              <p class="timeline-date">Jan 2024 – May 2026</p>
-              <h3>Data Science at Michigan</h3>
-              <p class="timeline-place">University of Michigan</p>
-              <p>Earned a B.S. in Data Science with High Honors. My honors thesis studied which video frames a hand-tracking model should learn from.</p>
-              <a href="projects/freebie.html#honors-thesis">Honors thesis</a>
+            <li>
+              <a class="milestone" href="#about">
+                <span class="milestone-node" aria-hidden="true"></span>
+                <span class="milestone-label"><span class="milestone-date">2024–2026</span><strong>Data Science</strong><span>University of Michigan</span></span>
+              </a>
             </li>
-            <li class="timeline-entry" id="stage-glioblastoma">
-              <button class="timeline-dot" type="button" aria-label="Scroll to glioblastoma imaging" hidden></button>
-              <p class="timeline-date">May 2024 – Feb 2026</p>
-              <h3>Glioblastoma imaging</h3>
-              <p class="timeline-place">University of Michigan · Multidisciplinary Design Program</p>
-              <p>Led a student team studying whether pathology slides can predict gene-expression patterns associated with survival.</p>
-              <a href="projects/glioblastoma.html">Glioblastoma project</a>
+            <li>
+              <a class="milestone" href="#glioblastoma">
+                <span class="milestone-node" aria-hidden="true"></span>
+                <span class="milestone-label"><span class="milestone-date">May 2024 – Feb 2026</span><strong>Glioblastoma imaging</strong><span>Michigan Design Program</span></span>
+              </a>
             </li>
-            <li class="timeline-entry" id="stage-freebie">
-              <button class="timeline-dot" type="button" aria-label="Scroll to Freebie" hidden></button>
-              <p class="timeline-date">Sep 2024 – May 2026</p>
-              <h3>Real-time hand tracking</h3>
-              <p class="timeline-place">University of Michigan · Draelos Lab</p>
-              <p>Trained and deployed models that track primate finger joints from video during BCI experiments.</p>
-              <a href="projects/freebie.html">Freebie project</a>
+            <li>
+              <a class="milestone" href="#freebie">
+                <span class="milestone-node" aria-hidden="true"></span>
+                <span class="milestone-label"><span class="milestone-date">Sep 2024 – May 2026</span><strong>Real-time hand tracking</strong><span>Draelos Lab</span></span>
+              </a>
             </li>
-            <li class="timeline-entry" id="stage-timekettle">
-              <button class="timeline-dot" type="button" aria-label="Scroll to Timekettle" hidden></button>
-              <p class="timeline-date">May – Sep 2026</p>
-              <h3>Real-time speech translation</h3>
-              <p class="timeline-place">Timekettle · Software Engineer Intern</p>
-              <p>Built end-to-end tests and latency monitoring for the live translation pipeline.</p>
-              <a href="projects/timekettle.html">Timekettle project</a>
+            <li>
+              <a class="milestone" href="#timekettle">
+                <span class="milestone-node" aria-hidden="true"></span>
+                <span class="milestone-label"><span class="milestone-date">May – Sep 2026</span><strong>Live speech translation</strong><span>Timekettle</span></span>
+              </a>
             </li>
-            <li class="timeline-entry" id="stage-ucsd">
-              <button class="timeline-dot" type="button" aria-label="Scroll to game agents" hidden></button>
-              <p class="timeline-date">2026 – Present</p>
-              <h3>Agents that build and test games</h3>
-              <p class="timeline-place">UC San Diego · Biwei Huang Lab</p>
-              <p>Designed a benchmark and evaluator for GameAnything, and worked on the agent architecture and fine-tuning for RSIGame.</p>
-              <a href="projects/gameanything.html">GameAnything</a>
-              <a href="projects/rsigame.html">RSIGame</a>
+            <li>
+              <a class="milestone" href="#gameanything">
+                <span class="milestone-node" aria-hidden="true"></span>
+                <span class="milestone-label"><span class="milestone-date">2026 – Present</span><strong>Game agents</strong><span>UC San Diego</span></span>
+              </a>
             </li>
           </ol>
         </div>
-      </section>
+        <div class="timeline-tools">
+          <p id="timeline-hint">Drag or scroll sideways. Select a point to jump to its entry.</p>
+          <div class="timeline-controls" hidden>
+            <button type="button" data-scroll="-1" aria-controls="timeline-rail">Earlier</button>
+            <button type="button" data-scroll="1" aria-controls="timeline-rail">Later</button>
+          </div>
+        </div>
+      </div>
+    </section>
 
-      <section class="projects" id="projects" aria-labelledby="projects-title">
-        <h2 id="projects-title">Projects</h2>
-        <ul class="project-grid" role="list">
-          <li>
-            <a class="project-card" href="projects/gameanything.html" aria-labelledby="gameanything-title">
-              <p class="project-meta">UC San Diego · Co-first author</p>
-              <h3 id="gameanything-title">GameAnything</h3>
-              <p>How do you score a playable game extension made from a video, image, or piece of writing? I designed the benchmark and its evaluation.</p>
-              <span class="project-link">Project details</span>
-            </a>
-          </li>
-          <li>
-            <a class="project-card" href="projects/rsigame.html" aria-labelledby="rsigame-title">
-              <p class="project-meta">UC San Diego · Agent development</p>
-              <h3 id="rsigame-title">RSIGame</h3>
-              <p>I designed a way for agents to find bugs in their own games, replay a fix, and keep track of which version works best.</p>
-              <span class="project-link">Project details</span>
-            </a>
-          </li>
-          <li>
-            <a class="project-card" href="projects/freebie.html" aria-labelledby="freebie-title">
-              <p class="project-meta">University of Michigan · BCI research</p>
-              <h3 id="freebie-title">Freebie and my honors thesis</h3>
-              <p>I trained models to track finger joints in real time and built a way to flag unfamiliar poses during an experiment.</p>
-              <span class="project-link">Project details</span>
-            </a>
-          </li>
-          <li>
-            <a class="project-card" href="projects/timekettle.html" aria-labelledby="timekettle-title">
-              <p class="project-meta">Timekettle · Software engineering</p>
-              <h3 id="timekettle-title">Real-time speech translation</h3>
-              <p>I tested the path from spoken audio to translated output and built monitoring to show where time was spent.</p>
-              <span class="project-link">Project details</span>
-            </a>
-          </li>
-          <li>
-            <a class="project-card" href="projects/glioblastoma.html" aria-labelledby="glioblastoma-title">
-              <p class="project-meta">University of Michigan · Student team lead</p>
-              <h3 id="glioblastoma-title">Glioblastoma imaging</h3>
-              <p>I led a team linking survival-associated gene expression to what we could learn from whole-slide pathology images.</p>
-              <span class="project-link">Project details</span>
-            </a>
-          </li>
-          <li>
-            <a class="project-card" href="projects/sleep-circuits.html" aria-labelledby="sleep-title">
-              <p class="project-meta">UC Berkeley · Neuroscience research</p>
-              <h3 id="sleep-title">Sleep circuits in mice</h3>
-              <p>My first neuroscience lab experience was an experimental study of how the frontal cortex responds during non-REM sleep.</p>
-              <span class="project-link">Project details</span>
-            </a>
-          </li>
-        </ul>
-      </section>
-    </div>
+    <section class="work wrap" id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Selected Projects</h2>
+      <article class="project-row" id="gameanything" aria-labelledby="gameanything-title">
+        <figure class="work-media gameanything-media">
+          <img src="assets/gameanything-figure.jpg" width="1199" height="1536" alt="Examples of playable game extensions from the GameAnything paper" loading="lazy">
+        </figure>
+        <div class="work-copy">
+          <p class="project-meta">UC San Diego · 2026 · Co-first author</p>
+          <h3 id="gameanything-title"><a href="projects/gameanything.html">GameAnything</a></h3>
+          <p>I proposed the benchmark and designed the evaluator for coding agents that turn videos, images, and writing into playable game extensions. The benchmark covers 205 tasks in 14 games.</p>
+          <p class="work-links"><a href="projects/gameanything.html">Project details</a><a href="https://arxiv.org/abs/2611.29238">Paper</a><a href="https://huggingface.co/spaces/GameAnything/GameAnything">Demos</a></p>
+        </div>
+      </article>
+      <article class="project-row" id="rsigame" aria-labelledby="rsigame-title">
+        <figure class="work-media">
+          <img src="assets/rsigame-gallery.webp" width="1600" height="1080" alt="A gallery of games from the RSIGame project" loading="lazy">
+        </figure>
+        <div class="work-copy">
+          <p class="project-meta">UC San Diego · 2026 · Co-author</p>
+          <h3 id="rsigame-title"><a href="projects/rsigame.html">RSIGame</a></h3>
+          <p>I designed two loops for an agent that discovers game bugs, replays the same inputs after a fix, and keeps the best version as it iterates.</p>
+          <p class="work-links"><a href="projects/rsigame.html">Project details</a><a href="https://arxiv.org/abs/2609.39045">Paper</a><a href="https://huggingface.co/spaces/RSIGame/rsigame-page">Demos</a></p>
+        </div>
+      </article>
+      <article class="project-row" id="freebie" aria-labelledby="freebie-title">
+        <div class="work-metric">
+          <span>15.8 <small>ms</small></span>
+          <p>Median end-to-end latency at 30 FPS</p>
+        </div>
+        <div class="work-copy">
+          <p class="project-meta">University of Michigan · 2024–2026</p>
+          <h3 id="freebie-title"><a href="projects/freebie.html">Freebie &amp; my honors thesis</a></h3>
+          <p>I trained and deployed models to track primate finger joints from video. In my thesis I worked on detecting unfamiliar poses during live experiments.</p>
+          <p class="work-links"><a href="projects/freebie.html">Project details</a><a href="projects/freebie.html#honors-thesis">Honors thesis</a></p>
+        </div>
+      </article>
+      <div class="previous-work">
+        <h2>Earlier Work</h2>
+        <article id="timekettle">
+          <p class="project-meta">Timekettle · May – Sep 2026</p>
+          <h3><a href="projects/timekettle.html">Real-time speech translation</a></h3>
+          <p>Built end-to-end tests and stage-by-stage latency monitoring for a live translation system.</p>
+        </article>
+        <article id="glioblastoma">
+          <p class="project-meta">University of Michigan · 2024–2026</p>
+          <h3><a href="projects/glioblastoma.html">Glioblastoma imaging</a></h3>
+          <p>Led a student team studying gene expression and whole-slide pathology images.</p>
+        </article>
+        <article id="sleep-circuits">
+          <p class="project-meta">UC Berkeley · 2023</p>
+          <h3><a href="projects/sleep-circuits.html">Sleep circuits in mice</a></h3>
+          <p>Worked on experiments about sensory responses during non-REM sleep and co-authored a paper in <i>Cell</i>.</p>
+        </article>
+      </div>
+    </section>
   </main>
+  <footer class="site-footer">
+    <div class="wrap"><a href="#top">Back to top</a></div>
+  </footer>
 </body>
 </html>
